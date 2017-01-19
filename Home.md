@@ -1,6 +1,6 @@
 Welcome to the XeusTrade wiki!
 
-XeusTrade is experimental code for Stock Trading with Fundamental Analysis.
+XeusTrade is experimental code for Stock Trading with Fundamental Analysis prediction.
 
 In a fast pace world, Analysis on the fly requires a very different architecture. Most of the current architecture involve stored data warehouses and use conventional methods for business intelligence. Moving into the zone of utlra low latency decision making requires a very different architecture and set of technologies. We are talking of real time business analytics and decision making with latencies in the order of milli or probably micro seconds.
 
